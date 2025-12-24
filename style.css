@@ -1,0 +1,156 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+  margin-bottom: 1
+  padding: 25px;
+  background-color:#fafafa;
+  color:#333;
+}
+
+
+.nav-bar{
+  background-color: red;
+  color: #fff;
+  display: flex;
+  position:space-between;
+  padding: 1rem 0;
+
+  
+justify-content: space-between;
+align-items: center;
+}
+
+.logo{
+  font-weight: bold;
+  font-size: 1rem;
+  color: #007bff;
+  text-transform: uppercase;
+}
+.nav-link{
+justify-content: space-between;
+list-style: none;
+display: flex;
+gap: 0.5rem;
+color: white;
+text-decoration: none;
+background-col
+}
+.nav-link a{
+  color: #fff;
+  text-decoration:none;
+}
+.banner{
+  position: relative;
+  height: 520px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding-left: 4rem;
+  color:#fff;
+}
+.bg-img{
+  position: absolute;
+  top:0; left: 0;
+  width: 100%; height: 100%;
+  background: url('./H35d537a6387541f88e2d782482f763cdz.jpg_720x720q50.jpg') no-repeat center center/cover;
+  z-index: 0;
+  filter: brightness(0.5);
+}
+
+.banner-text{
+  position: relative;
+  z-index: 1;
+}
+.banner-text h1{
+  font-size: 3rem;
+  color: #007bff;
+  
+}
+
+
+.banner-text p{
+  font-size: 1.2rem;
+  margin: 1.5rem 0 1rem;
+}
+
+
+.banner-btn{
+  background-color: gold;
+  color: #111;
+  padding:0.8rem 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.product{
+  padding: 3rem 2rem;
+}
+
+.tittle{
+  text-align: center;
+  margin-bottom: 4rem;
+  font-size:2rem;
+}
+
+.product-grid{
+  display: flex;
+  gap: 2rem;
+  margin-bottom:2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card{
+  background-color: #fff;
+  width:450px;
+  border-radius: 8px;
+  text-align: center;
+  padding: 3rem;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.09);
+}
+
+
+.product-card img{
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product-card h3{
+  margin:0.8rem 0 0 0.4rem;
+}
+
+.product-card p{
+  margin: 0.8rem 0 0 0.4rem;
+  color: #888;
+}
+
+.product-card button{
+  color: #111;
+  border-radius:9px ;
+  border: none;
+  padding:0.8rem 1rem;
+  background-color: gold;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.footer{
+  background-color: #111;
+  color:#ccc;
+  text-align: center;
+  padding: 2rem;
+}
+
+.footer .social a{
+  color: #007bff;
+  margin: 0 0 0.5rem;
+  text-decoration: none;
+}
